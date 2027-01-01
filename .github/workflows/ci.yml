@@ -65,6 +65,6 @@ jobs:
       # formatters enabled in .golangci.yml. v2.13.0 is the minimum that
       # can type-check a Go 1.27 module.
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
